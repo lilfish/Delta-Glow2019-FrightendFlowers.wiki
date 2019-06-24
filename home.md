@@ -13,11 +13,26 @@ There are a few different documents uploaded to this wiki. To make sure we don't
 
 ``[CONCEPTING] - your documentation title``
 
+``[PROGRAMMING] - your documentation title``
+
 This way you can immediately differentiate between the different document types.
  When adding a document make sure you add it to the list down here.
 
 # Documentation
 
+In the section ``documentation`` you can find all the documentation documents
+
+* [Frame documentation]([ DOCUMENTATION ] Frame)
+
 # Research 
 
+In the section ``research`` you can find all the research documents
+
 # Concepting
+
+In the section ``concepting`` you can find all the concepting documents
+
+
+# Programming
+
+In the section ``programming`` you can find all the documentation about the code
