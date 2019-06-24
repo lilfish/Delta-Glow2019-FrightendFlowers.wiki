@@ -33,9 +33,6 @@ Because the plants need to know if a person is closeby we’ll need a good dista
 *   Ultrasonic Range Finder - XL-MaxSonar-EZ4
 
 
-# 
-
-
 # Contribution matrix
 
 
