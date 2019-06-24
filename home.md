@@ -29,6 +29,7 @@ In the section ``documentation`` you can find all the documentation documents
 In the section ``research`` you can find all the research documents
 
 * [Plant pot research]([RESEARCH] Plant pot)
+* [Motor reserach (dutch)]([RESEARCH] Motor (dutch version))
 
 # Concepting
 
