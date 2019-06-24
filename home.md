@@ -29,12 +29,14 @@ In the section ``documentation`` you can find all the documentation documents
 In the section ``research`` you can find all the research documents
 
 * [Plant pot research]([RESEARCH] Plant pot)
-* [Motor reserach - dutch]([RESEARCH] Motor - dutch version)
+* [Motor research - dutch]([RESEARCH] Motor - dutch version)
+* [Led strips & Animations research]([RESEARCH] Led strip & Animations)
 
 # Concepting
 
 In the section ``concepting`` you can find all the concepting documents
 
+* [Animations concepting]([CONCEPTING] Animations concepting)
 
 # Programming
 
