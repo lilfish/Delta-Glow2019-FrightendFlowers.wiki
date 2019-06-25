@@ -42,3 +42,5 @@ In the section ``concepting`` you can find all the concepting documents
 # Programming
 
 In the section ``programming`` you can find all the documentation about the code
+
+* [How the sensor calculates the state]([PROGRAMMING]-How-the-sensor-calculates-the-state)
