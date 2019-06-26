@@ -12,9 +12,9 @@ These classes use interfaces. These interfaces can be found here:
 * [IMotor.hpp](https://git.fhict.nl/I393504/glow-2019/blob/master/Release/motorSensorController/IMotor.hpp)
 * [IDistanceSensor.hpp](https://git.fhict.nl/I393504/glow-2019/blob/master/Release/motorSensorController/IDistanceSensor.hpp)
 
-As you can see each interface has a cappital letter I infront of the file name. This is done so you can easily recognize the interface files. 
+As you can see each interface has a capital letter I in front of the file name. This is done so you can easily recognize the interface files.
 
-The frightend plants project is made with ``states``. The states used in the program are the following:
+The frightened plants project is made with ``states``. The states used in the program are the following:
 
 * UNINITIALIZED
 * CALM
@@ -74,7 +74,7 @@ More about this will be explained in the class documentation down here.
 
 ## A class
 
-A class can be devided in a few sections:
+A class can be divided in a few sections:
 
 * Includes
 * Private variables
@@ -82,7 +82,7 @@ A class can be devided in a few sections:
 * Constructor
 * Functions
 
-Down here is a explenation on every part:
+Down here is a explanation on every part:
 
 ### Includes
 
@@ -93,7 +93,7 @@ After that the second step is to include the ``Enums.hpp``. This way the class k
 
 ### Private variables
 
-When making a class, the first thing you'll have to make are the private variables. These are variables that that file is allowed to use. Other files cannot acces these variables.
+When making a class, the first thing you'll have to make are the private variables. These are variables that that file is allowed to use. Other files cannot access these variables.
 
 This is how that looks:
 
@@ -185,8 +185,11 @@ public:
 };
 ```
 
-We make sure that the arduino knows this will be only runned once and not called multiple times. After that we include the ``Enums.hpp`` to let the interface know about the different states.
+We make sure that the arduino knows this will be only run once and not called multiple times. After that we include the ``Enums.hpp`` to let the interface know about the different states.
 
 In the public you can see a few ``virtual`` functions. These are virtual because the class will replace these with the real function. By doing this, the interface knows that the program is allowed to have these functions. This way there is less room for errors.
 
-We need to be sure to set a virtual function to something like a 0, otherwhise the compiler doesn't know where to put this virtual function and is going to nag about it.
+We need to be sure to set a virtual function to something like a 0, otherwise the compiler doesn't know where to put this virtual function and is going to nag about it.
+
+
+
