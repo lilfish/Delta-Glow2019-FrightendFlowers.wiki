@@ -8,21 +8,21 @@ The first function that is called in this function, is the ``getDistance()`` fun
 
 ```c++
 if (state == CALM)
-        {
-            restlesness += y;
-        }
-        else if (state == RESTLESS1)
-        {
-            restlesness += (y + 1);
-        }
-        else if (state == RESTLESS2)
-        {
-            restlesness += (y + 2);
-        }
-        else if (state == RESTLESS3)
-        {
-            restlesness += (y + 3);
-        }
+{
+    restlesness += y;
+}
+else if (state == RESTLESS1)
+{
+    restlesness += (y + 
+}
+else if (state == RESTLESS2)
+{
+    restlesness += (y + 2);
+}
+else if (state == RESTLESS3)
+{
+    restlesness += (y + 3);
+}
 
 ```
 
