@@ -45,3 +45,4 @@ In the section ``programming`` you can find all the documentation about the code
 
 * [How the sensor calculates the state]([PROGRAMMING]-How-the-sensor-calculates-the-state)
 * [Debugging]([PROGRAMMING] Debugging)
+* [How to work with the classes]([PROGRAMMING] How to work with the classes)
