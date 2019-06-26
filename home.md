@@ -23,6 +23,7 @@ This way you can immediately differentiate between the different document types.
 In the section ``documentation`` you can find all the documentation documents
 
 * [Frame documentation]([DOCUMENTATION] Frame)
+* [Class diagram]([DOCUMENTATION] Class diagram)
 
 # Research 
 
