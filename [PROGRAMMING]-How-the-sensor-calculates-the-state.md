@@ -2,7 +2,7 @@
 
 In this document you can see how the sensor used in the demo calculates the state of the flower. This is done with the function: ```UltrasonicDistanceSensor::CalculateRestlesness``` and can be found [here](https://git.fhict.nl/I393504/glow-2019/blob/master/Release/motorSensorController/UltrasonicDistanceSensor.hpp)
 
-The first function that is called in this function, is the ``getDistance()`` function. This will return a float with the distance in CM. Of the `current_detected_distance` is higher than 250, the plant will calm down. Otherwhise there will be a small calculation to see how fast the plant should 'stress'.
+The first function that is called in this function, is the ``getDistance()`` function. This will return a float with the distance in CM. If the `current_detected_distance` is higher than 250, the plant will calm down. Otherwhise there will be a small calculation to see how fast the plant should 'stress'.
 
 ```y = speed - (float(speed) / 250 * current_detected_distance);``` This function uses the ``int speed`` which can be set from 1 to something higher. This allows us to change the stress speed of the plant. After this it will check in which state the plant is now. For each state the ``float y`` will get an extra number. This way the plant will stress faster when it's already a bit stressed. This is done like this:
 
