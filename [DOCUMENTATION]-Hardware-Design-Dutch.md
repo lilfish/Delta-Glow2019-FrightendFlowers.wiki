@@ -38,3 +38,35 @@ Er zit ook een afstandssensor op het frame; onder de pot om precies te zijn. Dez
 Dan nu de verschillen tussen de ontwerpen. In het eerste ontwerp is de distance sensor verbonden met de controller voor de ledstrip. Dit betekend, voor dit ontwerp, dat de controller voor de ledstrip niet alleen verantwoordelijk is voor het bedienen van de strip. De controller is ook verantwoordelijk voor het uitlezen van de distance sensor, om deze waardes vervolgens ook te analyseren. Vervolgens stuurt deze controller naar de motor controller of de pot al dan niet moet gaan trillen. Daarnaast moet deze controller dan ook de potten naast zich in gaan lichten over de pulsen; hierover dadelijk meer. Deze serial communicatie zal de animaties blokkeren.
 
 In het tweede ontwerp heeft de motor controller de verantwoordelijkheid van het uitlezen en verwerken van de sensor data. Ook zal deze controller met de naburige frames moeten communiceren. Nadeel hier is dat de controller de pot niet kan bewegen als dit gebeurt. Welke van de twee ontwerpen het beste werkt, zal in de praktijk moeten blijken.
+
+#### communicatie tussen frames: een modulair systeem
+Ik heb nu omschreven hoe een frame eruit zou kunnen zien, maar hoe komt dat nou samen met andere frames? Er is een groot obstakel dat komt kijken bij het opschalen van de installatie, en dat is de communicatie tussen de frames. 
+
+Ten eerste kan de data in een ledstrip maar een kant op. Laten we zeggen óf naar links óf naar rechts. Als een frame alleen de strip die rechts van zich hangt kan bedienen, zouden pulsen die naar links moeten niet getoond kunnen worden. Daar heb ik de volgende oplossing voor bedacht.
+
+Alle frames hebben aan hun linker- en rechterkant een serial RX en TX (en ground) lopen. Deze lijnen worden gebruikt door de frames om te vertellen aan de naburige frames of er pulsen komen, welke kant ze opgaan, en hoe intens ze zijn. De naburige frames kunnen de animaties dan tekenen op hun eigen ledstrips, zodat het lijkt alsof de puls op natuurlijke wijze doorloopt.
+
+Er moet dan goed op timing gelet worden om te voorkomen dat pulsen asynchroon gaan lopen; denk aan het nemen van een hoge baudrate, en kijken wat een geschikte offset zou zijn om de buurman in te lichten (als ik tegen mijn buur zeg dat hij moet gaan pulsen, vanaf welke pixel moet ik dat dan zeggen om het geheel zo synchroon mogelijk te laten lopen).
+Een groot voordeel van dit systeem is dat het volledig modulair is; of er nou 4 of 40000 frames op een rij staan, de pulsen zullen op deze manier altijd doorgegeven worden. Als er een frame volgens deze methode gemaakt wordt, is het vanaf dan alleen productiewerk. Dezelfde software en hetzelfde hardware ontwerp kan gebruikt blijven worden.
+
+#### communicatie/protocol
+Om de communicatie tussen de hardwareonderdelen mogelijk te maken heb ik een protocol ontwerp gemaakt.
+
+Ik heb het hardware ontwerp voorzien van een aantal nummers. Per cijfer ga ik zeggen wat de communicatie is die er verloopt.
+
+De verschillen tussen de twee hardware ontwerpen beschrijf ik naderhand
+
+![alt text](https://imgur.com/JRzVyCI.png "Communication Design")
+
+1. ##### Ledstrip Data
+De ledstrip data is de lijn die de pixels op de strip aanstuurt. Deze is verbonden met de ledstrip controller op beide ontwerpen. De ledstrip (niet de animaties) die hieraan hangt gaat maar een richting op, links of rechts. De andere kant wordt bestuurt door het naburige frame.
+
+2. ##### Sensor Data
+Dit is een analoge datalijn. De reden dat voor analoog gekozen is, is in het kader van snelheid. Serial zou een grotere vertraging opleveren. De sensor leest de afstand tussen de bezoekers en de pot. De sensor data wordt in dit ontwerp verwerkt door de ledstrip controller.
+
+3. ##### Communicatie tussen de twee Arduino’s
+De communicatie tussen de twee Arduino's heeft twee belangrijke functies. Van beneden naar boven, wordt gezegd hoe dichtbij een hand is, en of de motor moet gaan schudden. Ook wordt doorgegeven of de volgende pot/frame moet gaan pulsen, want de communicatie tussen losse frames verloopt via de bovenste Arduino’s.
+Van boven naar beneden wordt doorgegeven of de onderste Arduino moet pulsen, naar aanleiding van signalen van het andere buurframe. Het tegenovergestelde van het verhaal met de pulsen van beneden naar boven.
+
+4. ##### Communicatie van frame naar frame
+Deze communicatie is bedoelt om van frame naar frame door te geven welke pulsen waarheen moeten. Dit heeft te maken met het eenrichtingsverkeer van de data van de ledstrips.
