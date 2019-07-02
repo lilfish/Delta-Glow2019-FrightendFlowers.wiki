@@ -1,4 +1,5 @@
 # How to work with the classes
+## Author: Vincent Venhuizen
 
 In the main code files (the .ino files) we make use of classes. A good example of this can be found in the ``motorSensorController.ino``. This main code uses the following classes:
 
