@@ -17,7 +17,7 @@
 | ``void TurnOffLeds();`` | Set all the leds off on a ledstrip & update | 
 | ``void TurnOnLeds(int r, int g, int b);`` | Turn all the leds into a certain color on a ledstrip |
 
-## Intilizing a ledstrip
+## Initializing a ledstrip
 
 When adding a ledstrip you have to give the ledArray, the amounts of led and the brightness. This function looks like this:
 

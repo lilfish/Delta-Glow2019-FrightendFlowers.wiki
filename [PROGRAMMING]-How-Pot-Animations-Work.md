@@ -115,3 +115,7 @@ When #define DEBUG is not commented, the following output will be printed when t
 | ------ |
 | fadeIn&out effect - counter: + fadeIn_counter |
 | Brightness is set to: + brightness |
+
+## In debug mode
+
+In the debug mode the ``fade_speed`` and the ``fade_effect_speed`` are set to 20. Without debug the speed for ``fade_speed`` is 3000 and the ``fade_effect_speed`` is 1000. This is done because the serial print takes alot of time, which is an annoyance while debugging. 

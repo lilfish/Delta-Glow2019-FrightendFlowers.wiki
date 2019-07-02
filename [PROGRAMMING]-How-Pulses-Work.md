@@ -14,6 +14,29 @@
 | ``void TurnOffLeds();`` | Turn all leds off of that strip |
 | ``void TurnOnLeds(int r, int g, int b);`` | Turn all leds on with a int r, int g, and int b for rgb. | 
 
+## Initializing
+
+When intelizing a new led strip there will be a new ``pulseLeftArray`` and ``pulseRightArray`` togheter with a ``arraySizeLeft`` and ``arraySizeRight``. 
+
+When the class calls itself, the values of these arrays will be set to -1. This way the pulse won't update since it's not the same or higher as 0.
+
+```c++
+PulseAnimator::PulseAnimator(ILedstrip *strip)
+{
+    this->strip = strip;
+    this->stripSize = strip->GetSize();
+
+    for (byte i = 0; i < arraySizeLeft; i++)
+    {
+        this->pulseLeftArray[i] = -1;
+    }
+
+    for (byte i = 0; i < arraySizeRight; i++)
+    {
+        this->pulseRightArray[i] = -1;
+    }
+}
+```
 
 ## Adding a pulse
 
