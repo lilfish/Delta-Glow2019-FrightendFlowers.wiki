@@ -2,15 +2,16 @@
 
 >  If you don't know how the WS2812Strip class works it might be smart to read this one first [here]([PROGRAMMING]-How-The_ws2812Strip-Class-Works)
 
-## Available commands
+## Available functions
 
-``pulseAnimator->PulseLeft();`` 
+| Function | What is does |
+| ------ | ------ |
+| ``void PulseLeft();`` | Add a pulse to the left side of a ledstrip with the color of the plant (from Colors.hpp) |
+| ``void PulseRight();`` | Add a pulse to the right side of the ledstrip with the neighbor plant color (from Colors.hpp) |
+| ``void Update();`` | Update all the leds using millis so it's non blocking. |
+| ``void TurnOffLeds();`` | Turn all leds off of that strip |
+| ``void TurnOnLeds(int r, int g, int b);`` | Turn all leds on with a int r, int g, and int b for rgb. | 
 
-Add a pulse to the left side of a ledstrip with the color of the plant (from Colors.hpp)
-
-``pulseAnimator->PulseRight();``
-
-Add a pulse to the right side of the ledstrip with the neighbor plant color (from Colors.hpp)
 
 ## Adding a pulse
 
