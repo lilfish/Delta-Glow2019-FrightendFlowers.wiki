@@ -18,7 +18,7 @@ When the arduino receives a 'l' or a 'r' trough serial, the `animator->PulseLeft
 
 In the function first a random int is made between 1 and 3, this is the pulse width. After that the `left_counter` int aosre made. These will make sure that the random pulse width will be made in a correct way. This code looks like this: 
 
-```C++
+```c++
 randNumber = random(1, 3);
 int left_counter = 0;
 ```
@@ -26,7 +26,7 @@ int left_counter = 0;
 After this we check in an array if there is a number *-1*. This number will be changed to *0* or the *stripsize*, depending on which side it has to start. When a number is changed to 0, a 1 will be added to the left_counter. The left_counter is also added to the PulseArray. This way we get a pulseArray that starts with 1, 2, 3 in the case we got a random int of 3. When the left_counter is the same size as the randomNumber, the for loop won't change any -1 numbers to 0.
 
 The code for all this looks like this:
-```C++
+```c++
 for (size_t i = 0; i < arraySizeLeft; i++)
 {
     if (left_counter != randNumber)
@@ -62,7 +62,7 @@ When #define DEBUG is not commented, the following output will be as following:
 
 When going to the update function, the first thing you notice is that there is a if statment for millis that looks like this:
 
-```C++
+```c++
 if (millis() > pulse_timer + pulse_update_period)
     {
         pulse_timer = millis();
@@ -74,7 +74,7 @@ This is done so that we can control the speed of the ledstrip without having to 
 
 In this if statements there are two for loops which control the led position and color. This function looks like this:
 
-```C++
+```c++
 ...
 for (int i = 0; i < arraySizeLeft; i++)
 {
@@ -99,7 +99,7 @@ The second thing we check is if there is a intiger in the pulseArray[i] which is
 
 The same is done with the right pulseArray. But than instead of checking if it's bigger or same as stripsize, we check if it's 0. We also don't add a 1 to the pulseArra[i], but we subtract one. This way the led effect will go backwards instead of forward. We use the neighbor color for this effect making it look like the neighbor plant is talking to this plant.
 
-```C++
+```c++
 ...
 for (size_t i = 0; i < arraySizeLeft; i++)
 {
@@ -116,7 +116,7 @@ for (size_t i = 0; i < arraySizeLeft; i++)
 ```
 After that we update the strip so that the right color is shown. When the update has been done, we black out the full ledstrip so that the next time the ledstrip will be updated, the ledlight that was previously on is now off. This is done like this:
 
-```C++
+```c++
     ...
     strip->Update();
     strip->ClearStrip();
