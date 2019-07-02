@@ -2,6 +2,16 @@
 
 >  If you don't know how the WS2812Strip class works it might be smart to read this one first [here]([PROGRAMMING]-How-The_ws2812Strip-Class-Works)
 
+## Available commands
+
+``pulseAnimator->PulseLeft();`` 
+
+Add a pulse to the left side of a ledstrip with the color of the plant (from Colors.hpp)
+
+``pulseAnimator->PulseRight();``
+
+Add a pulse to the right side of the ledstrip with the neighbor plant color (from Colors.hpp)
+
 ## Adding a pulse
 
 When the arduino receives a 'l' or a 'r' trough serial, the `animator->PulseLeft(255);`or `animator->PulseRight(255);` is called. If we go into the *PulseAnimator.hpp* file we can see this function in the class.
