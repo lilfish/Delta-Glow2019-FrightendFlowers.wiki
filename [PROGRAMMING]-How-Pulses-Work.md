@@ -116,6 +116,7 @@ After that we update the strip so that the right color is shown. When the update
 ### Debugging
 
 When #define DEBUG is not commented, the following output will be as following:
+
 | Serial output - Update | When |
 | ------ | ------ |
 | Updating leds |
