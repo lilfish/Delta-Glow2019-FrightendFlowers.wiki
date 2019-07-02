@@ -1,4 +1,5 @@
 # Debugging
+## Author: Vincent Venhuizen
 
 In the main script (the .ino file) there is a line at the top of the program which looks like this: ```// #define DEBUG ```. When you uncomment this line, the whole program will go into debug mode. This way the communication will **NOT WORK**.
 
