@@ -2,6 +2,7 @@
 
 
 >  If you don't know how classes work it might be smart to read this one first [here]([PROGRAMMING] How to work with the classes)
+
 >  The WS2812Strip uses the ``ILedstrip`` interface. 
 
 ## Available functions
