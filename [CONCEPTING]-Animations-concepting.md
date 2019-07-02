@@ -1,6 +1,6 @@
 
 # Animations Conceptings
-
+## Author: Davey Hurkmans
 
 # General rules for the concepts
 
