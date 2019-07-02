@@ -32,7 +32,7 @@ In the section ``documentation`` you can find all the documentation documents
 In the section ``research`` you can find all the research documents
 
 * [Plant pot research]([RESEARCH] Plant pot)
-* [Motor research - dutch]([RESEARCH] Motor - dutch version)
+* [Motor research - dutch]([RESEARCH]-Motor-dutch-version)
 * [Led strips & Animations research]([RESEARCH] Led strip & Animations)
 * [Sensor research]([RESEARCH] Sensors)
 
