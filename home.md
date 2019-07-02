@@ -16,7 +16,9 @@ There are a few different documents uploaded to this wiki. To make sure we don't
 ``[PROGRAMMING] - your documentation title``
 
 This way you can immediately differentiate between the different document types.
- When adding a document make sure you add it to the list down here.
+When adding a document make sure you add it to the list down here.
+
+There is also a ``Todo`` list which can be found [here](Todo)
 
 # Documentation
 
@@ -50,3 +52,5 @@ In the section ``programming`` you can find all the documentation about the code
 * [How the WS2812Strip class works]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
 * [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
 * [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
+
+
