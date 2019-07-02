@@ -47,3 +47,6 @@ In the section ``programming`` you can find all the documentation about the code
 * [How the sensor calculates the state]([PROGRAMMING]-How-the-sensor-calculates-the-state)
 * [Debugging]([PROGRAMMING] Debugging)
 * [How to work with the classes]([PROGRAMMING] How to work with the classes)
+* [How the WS2812Strip class works]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
+* [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
+* [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
