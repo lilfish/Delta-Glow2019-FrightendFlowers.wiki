@@ -1,4 +1,5 @@
 # How the sensor calculates the state
+## Author: Vincent Venhuizen
 
 In this document you can see how the sensor used in the demo calculates the state of the flower. This is done with the function: ```UltrasonicDistanceSensor::CalculateRestlesness``` and can be found [here](https://git.fhict.nl/I393504/glow-2019/blob/master/Release/motorSensorController/UltrasonicDistanceSensor.hpp)
 
