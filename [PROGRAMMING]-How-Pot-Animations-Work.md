@@ -2,6 +2,8 @@
 
 >  If you don't know how the WS2812Strip class works it might be smart to read this one first [here]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
 
+>  The WS2812Strip uses the ``IAnimator`` interface. 
+
 ## Available functions
 
 | Function | What is does |
