@@ -1,4 +1,5 @@
 # How the WS2812Strip class works
+## Author: Vincent Venhuizen
 
 
 >  If you don't know how classes work it might be smart to read this one first [here]([PROGRAMMING] How to work with the classes)
