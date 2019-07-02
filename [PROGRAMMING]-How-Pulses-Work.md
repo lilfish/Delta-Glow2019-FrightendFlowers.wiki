@@ -1,4 +1,5 @@
 # How pulses work
+## Author: Vincent Venhuizen
 
 >  If you don't know how the WS2812Strip class works it might be smart to read this one first [here]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
 
