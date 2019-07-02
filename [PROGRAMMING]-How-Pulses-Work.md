@@ -46,7 +46,7 @@ For the function `PulseRight` the same is done, but instead of setting values to
 
 ### Debugging
 
-When #define DEBUG is not commented, the following output will be as following:
+When #define DEBUG is not commented, the following output be printed:
 | Serial output - PulseLeft |
 | ------ |
 | (RIGHT) Adding a pulse to the  ledstrip - Pulse width: + randNumber|
@@ -126,11 +126,10 @@ After that we update the strip so that the right color is shown. When the update
 
 ### Debugging
 
-When #define DEBUG is not commented, the following output will be as following:
+When #define DEBUG is not commented, the following output will be printed:
 
 | Serial output - Update | When |
 | ------ | ------ |
-| Updating leds |
 | (LEFT) + arraySizeLeft + : [+ pulseLeftArray[i], +] | if arraySizeLeft has something else than -1 in it |
 | (LEFT) Done playing a full strip | When done playing a full animation |
 | (RIGHT) + arraySizeRight + : [+ pulseRightArray[i], +] | if pulseRightArray has something else than -1 in it |

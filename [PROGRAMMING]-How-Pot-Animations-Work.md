@@ -2,8 +2,114 @@
 
 >  If you don't know how the WS2812Strip class works it might be smart to read this one first [here]([PROGRAMMING]-How-The_ws2812Strip-Class-Works)
 
+## Available functions
+
+| Function | What is does |
+| ------ | ------ |
+| ``void StartFadeIn()`` | Start the fade in effect on a ledstrip |
+| ``void StartFadeOut()`` | Start the fade out effect on a ledstrip |
+| ``void StartPulseEffect()`` | Show a pulse effect on a strip |
+| ``void Update();`` | Updates all the fade effects that have started. |
+| ``void TurnOffLeds();`` | Turn all leds off of that strip |
+| ``void TurnOnLeds(int r, int g, int b);`` | Turn all leds on with a int r, int g, and int b for rgb. | 
+
 # FadeIn
+
+The FadeIn function fades brightness of the ledstrip from 0 to 255.
+
+In the program we first check if the ``StartFadeIn_Bool`` is true, this will set be true trough the function ``StartFadeIn()``.
+
+```c++
+if (StartFadeIn_Bool)
+    {
+    ...
+```
+
+After that we check if the ``fadeIn_counter`` is the same as ``fade_speed``. If this is not the case, the ``fadeIn_counter`` will gain 1. After that the brightness of that point is calculated using the private ``SinEasingFunction`` function. This will return a brightness in a float. We'll cast this to int and with the WS2812Strip class we change the brightness with the ``SetBrightness`` function.
+This looks like this:
+
+```c++
+...
+if (fadeIn_counter != fade_speed)
+    {
+        fadeIn_counter += 1;
+        float brightness = 0;
+
+        brightness = SinEasingFunction(fadeIn_counter, 0, max_brightness, fade_speed);
+
+        strip->SetBrightness(int(brightness));
+    }
+...
+```
+
+if the ``fadeIn_counter`` is the same as ``fade_speed`` we set the boolean ``StartFadeIn_Bool`` to false and the ``fadeIn_counter`` to 0.
+
+```c++
+...
+else
+    {
+        fadeIn_counter = 0;
+        StartFadeIn_Bool = false;
+    }
+}
+```
+### Debugging
+
+When #define DEBUG is not commented, the following output will be printed when the FadeIn function is running:
+
+| Serial output - Update |
+| ------ |
+| Fade in effect - counter: + fadeIn_counter |
+| Brightness is set to: + brightness |
 
 # FadeOut
 
-# FadeEffect
+The FadeOut function looks very similar to the FadeIn function. The only difference is that the brightness that is calculated with the private ``SinEasingFunction`` function is subtracted from the ``max_brightness``. This will reverse the function.
+
+### Debugging
+
+When #define DEBUG is not commented, the following output will be printed when the FadeOut function is running:
+
+| Serial output - Update |
+| ------ |
+| Fade out effect - counter: + fadeIn_counter |
+| Brightness is set to: + brightness |
+
+# PulseEffect
+
+The PulseEffect function also looks very similar. The big difference here is that when the counter ``fadeEffect_counter`` is the same or smaller than ``fade_speed``, the effect will be reversed by subtracting the brightness, calculated with the private ``SinEasingFunction`` function, from the ``brightness``.
+
+```c++
+if(StartFadeEffect_Bool){
+        
+        float brightness = 0;
+        if (fadeEffect_counter != fade_speed)
+        {
+            fadeEffect_counter += 1;
+            if (fadeEffect_counter <= fade_speed / 2)
+            {
+                brightness = max_brightness - SinEasingFunction(fadeEffect_counter, 0, max_brightness, fade_effect_speed);
+            }
+            else
+            {
+                brightness = SinEasingFunction(fadeEffect_counter, 0, max_brightness, fade_effect_speed);
+            }
+
+            strip->SetBrightness(int(brightness));
+        }
+        else
+        {
+            fadeEffect_counter = 0;
+            StartFadeEffect_Bool = false;
+        }
+    }
+```
+
+### Debugging
+
+When #define DEBUG is not commented, the following output will be printed when the PulseEffect function is running:
+
+| Serial output - Update |
+| ------ |
+| fadeIn&out effect - counter: + fadeIn_counter |
+| Brightness is set to: + brightness |
