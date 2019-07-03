@@ -32,7 +32,6 @@ In the section ``documentation`` you can find all the documentation documents
 In the section ``research`` you can find all the research documents
 
 * [Plant pot research]([RESEARCH] Plant pot)
-* [Motor research - dutch]([RESEARCH]-Motor-dutch-version)
 * [Led strips & Animations research]([RESEARCH] Led strip & Animations)
 * [Sensor research]([RESEARCH] Sensors)
 
@@ -52,3 +51,4 @@ In the section ``programming`` you can find all the documentation about the code
 * [How the WS2812Strip class works]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
 * [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
 * [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
+* [How the motor control works]([RESEARCH]-Motor-dutch-version)
