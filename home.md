@@ -52,3 +52,4 @@ In the section ``programming`` you can find all the documentation about the code
 * [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
 * [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
 * [How the motor control works]([RESEARCH]-Motor-dutch-version)
+* [hoi]([PROGRAMMING]How-the-communication-works)
