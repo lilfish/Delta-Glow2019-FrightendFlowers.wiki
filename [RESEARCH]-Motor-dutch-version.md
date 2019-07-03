@@ -1,11 +1,11 @@
 ## Author: Geert Boer
 ## English:
 
-**Hello**
+**Controlling the stepper**
 
 The Frightened Flowers project requires a mechanical installation, which is able to lift, drop and shake a specific flower pot. I've decided that, for the project, it's best to use a stepper for this task. That is because steppers are very precisely controllable, and easy to keep track of.
 
-**Controlling the steppers**
+### Stepper control software
 
 There are 3 features a stepper has to fullfill, namely: Lifting, Dropping and Shaking. 
 
@@ -68,6 +68,25 @@ void StepperMotor::FallDown()
 }
 ```
 This solution is good, but not perfect. The pot drops nicely, but it doesn't drop as fast as it does when I simply pull the power to the motor driver. Maybe cutting the power to the driver using something like transistor would give better results, but this suffices.
+
+***Shaking*** \
+Shaking is the most difficult part of the software, because there are more physical variables that come to play. I'll start off with my code:
+```
+bool StepperMotor::Shake(int intensity)
+{
+  stepper->step(intensity);
+  stepper->step(-1 * intensity);
+  return true;
+}
+```
+Pretty basic, going intensity steps up and going intensity steps down in order. The speed of the stepper, previously set, influences the shaking movement a lot. Faster, or slower, isn't always better. A balance has to be found, just like when swinging a swing. The same goes for step size (intensity). 
+
+### Hardware solution, and notes
+The stepper we used was a 42BYGHW811. It has a torque of 4,8kg/cm. I used a shaft diameter of 1 cm. The amount of weight the stepper is able to lift, depends on the speed of the motor, and the voltage you throw at it. With this motor, 5v, and a speed of 120 steps/second works good enough. Optimisations could benefit the installation, but that depends on the final hardware. I used a wooden disk glued to the shaft of the motor, maybe that's not ideal...
+I also used an L298N motor driver, which worked really nice for supporting high voltages without destroying the controlling hardware, which is nice.
+
+
+## OLD DUTCH TEXT
 
 
 **Inleiding**
