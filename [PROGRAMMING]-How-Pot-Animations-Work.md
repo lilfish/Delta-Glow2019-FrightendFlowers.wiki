@@ -121,9 +121,13 @@ When #define DEBUG is not commented, the following output will be printed when t
 
 In the debug mode the ``fade_speed`` and the ``fade_effect_speed`` are set to 20. Without debug the speed for ``fade_speed`` is 3000 and the ``fade_effect_speed`` is 1000. This is done because the serial print takes alot of time, which is an annoyance while debugging. 
 
+# Update
+
+In the update function the functions above are updated each time the update function is called. Making the animation look nice and non blocking for the other code of the main file (.ino)
+
 ---
 
-## Easing functions
+# Easing functions
 
 In the pot animations we make use of a certain easing function, this function is called ``SinEasingFunction(float t, float b, float c, float d)``.
 
