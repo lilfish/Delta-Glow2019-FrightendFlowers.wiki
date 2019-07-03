@@ -120,3 +120,22 @@ When #define DEBUG is not commented, the following output will be printed when t
 ## In debug mode
 
 In the debug mode the ``fade_speed`` and the ``fade_effect_speed`` are set to 20. Without debug the speed for ``fade_speed`` is 3000 and the ``fade_effect_speed`` is 1000. This is done because the serial print takes alot of time, which is an annoyance while debugging. 
+
+---
+
+## Easing functions
+
+In the pot animations we make use of a certain easing function, this function is called ``SinEasingFunction(float t, float b, float c, float d)``.
+
+The letters have the following meaning:
+
+* time: the elapsed time
+* begin: initial value of a property (width, left, margin, opacity, 
+* change: displacement, (end value - start value)
+* duration: total time the animation will take
+
+In the pot animations we use the Sine function. There are more functions like this and they can be found [here](https://github.com/jesusgollonet/ofpennereasing/tree/master/PennerEasing)
+
+> for other languages than C++ check [this page](http://robertpenner.com/easing/)
+
+If you want to see a visualization on how these functions work you can [check this page](https://easings.net/en)
