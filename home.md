@@ -26,6 +26,7 @@ In the section ``documentation`` you can find all the documentation documents
 
 * [Frame documentation]([DOCUMENTATION] Frame)
 * [Class diagram]([DOCUMENTATION] Class diagram)
+* [Communication]([PROGRAMMING]How-the-communication-works)
 
 # Research 
 
@@ -52,4 +53,3 @@ In the section ``programming`` you can find all the documentation about the code
 * [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
 * [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
 * [How the motor control works]([RESEARCH]-Motor-dutch-version)
-* [hoi]([PROGRAMMING]How-the-communication-works)
