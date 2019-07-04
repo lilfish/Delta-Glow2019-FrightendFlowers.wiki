@@ -102,7 +102,7 @@ Per pot we need the following hardware:
 
 ## In Pot
 
-![alt_text](https://imgur.com/a/UsDmn3h)
+![65176476_204137497138178_5297571276028641280_n](uploads/f9831bae94dc1eb7000009bc41cd0c2c/65176476_204137497138178_5297571276028641280_n.jpg)
 
 ## Eventually 
 
@@ -110,11 +110,11 @@ After doing multiple trials, we decided that it is better to have a pot white wi
 
 1. The placement of led strip inside inch 
 
-![alt_text](https://imgur.com/FHYfbsp)
+![alt_text]((uploads/d0e4571904fbd9708ec8d5f5c2b30b9e/65943924_2202596123171802_7471736038260473856_n.jpg))
 
 2. The placement of led strip inside the pot 
 
-![alt_text](https://imgur.com/X6EsJtP)
+![alt_text]([video-1562268572](uploads/93f75e8db77f8b1e397c5841f0272bb9/video-1562268572.mp4)![65943924_2202596123171802_7471736038260473856_n])
 
 To secure the hardware parts, it is better to put a transparent thin pot inside the main one. 
 
