@@ -100,8 +100,21 @@ Per pot we need the following hardware:
 *   The power supply which can be used per multiple pots 2-3, or we can use the batteries inside the pot
 *   Buck converter, which converts 12v to 5v for Arduino to run
 
-
-## In Frame
-
-
 ## In Pot
+
+![alt_text](https://imgur.com/a/UsDmn3h)
+
+## Eventually 
+
+After doing multiple trials, we decided that it is better to have a pot white with inch, so you can place one led strip in the inch while the other one is inside the pot. Led strip inside the inch will show the visitor the color of the flower. Led strip inside the pot will show the inner thinking process happening inside the pot after getting signal.
+
+1. The placement of led strip inside inch 
+
+![alt_text](https://imgur.com/FHYfbsp)
+
+2. The placement of led strip inside the pot 
+
+![alt_text](https://imgur.com/X6EsJtP)
+
+To secure the hardware parts, it is better to put a transparent thin pot inside the main one. 
+
