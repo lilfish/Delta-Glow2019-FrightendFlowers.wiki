@@ -3,6 +3,9 @@
 
 In the main script (the .ino file) there is a line at the top of the program which looks like this: ```// #define DEBUG ```. When you uncomment this line, the whole program will go into debug mode. This way the communication will **NOT WORK**.
 
+The reason why it will not work is because we use serial communication to communicate with other arduino's/plants.
+Another thing with the debug mode is that it makes the program run really slow. Each print takes a bit of time. It's good for debugging, but not for the final product.
+
 When using the debug mode you can print variables and other things like this:
 
 ```c++
