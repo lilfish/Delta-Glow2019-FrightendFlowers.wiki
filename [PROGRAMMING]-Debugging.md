@@ -38,5 +38,5 @@ There is also the option to add an ``else`` to the debug function. This is done 
 #endif
 ```
 
-This example above is from [the SerialCommunicator.hpp](https://git.fhict.nl/I393504/glow-2019/blob/master/Release/motorSensorController/SerialCommunicator.hpp)
+The example above is from the old SerialCommunicator.hpp file.
 
