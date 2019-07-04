@@ -110,11 +110,11 @@ After doing multiple trials, we decided that it is better to have a pot white wi
 
 1. The placement of led strip inside inch 
 
-![alt_text]((uploads/d0e4571904fbd9708ec8d5f5c2b30b9e/65943924_2202596123171802_7471736038260473856_n.jpg))
+![65943924_2202596123171802_7471736038260473856_n](uploads/0ebe917c137ae8fa57d6ee3b659e2f57/65943924_2202596123171802_7471736038260473856_n.jpg)
 
 2. The placement of led strip inside the pot 
 
-![alt_text]([video-1562268572](uploads/93f75e8db77f8b1e397c5841f0272bb9/video-1562268572.mp4)![65943924_2202596123171802_7471736038260473856_n])
+![video-1562268572](uploads/50d24b9f4a8f555990a5d4103b976666/video-1562268572.mp4)
 
 To secure the hardware parts, it is better to put a transparent thin pot inside the main one. 
 
