@@ -161,7 +161,7 @@ The first concept focuses on sending messages from one plant to another and the 
 
 The communication has to be clear and show the main idea to the crowd.
 
-![alt_text](http://prntscr.com/odlzod)
+![alt_text](https://imgur.com/UaRdwuO)
 
 These following things can be displayed in certain situations:
 
@@ -208,11 +208,7 @@ These following things can be displayed in certain situations:
 
 The concept is about plants leaving pieces of itself in the pots of the other plants this communication is based on a rainbow concept of the plant pots. Whenever plants talk to each other they send bits of information to another plants pot and the message will be displayed in each plants personal color.
 
---
-
-(img)
-
---
+![alt_text](https://imgur.com/QRnwhru)
 
 These following things can be displayed in certain situations:
 
