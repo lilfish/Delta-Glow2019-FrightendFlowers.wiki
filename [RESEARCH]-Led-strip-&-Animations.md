@@ -161,7 +161,7 @@ The first concept focuses on sending messages from one plant to another and the 
 
 The communication has to be clear and show the main idea to the crowd.
 
-![alt_text](https://imgur.com/UaRdwuO)
+![alt_text](![image](uploads/d13c6c75f7f4465dbe95fe220b3b9d52/image.png))
 
 These following things can be displayed in certain situations:
 
