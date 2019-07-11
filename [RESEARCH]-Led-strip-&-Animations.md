@@ -161,11 +161,7 @@ The first concept focuses on sending messages from one plant to another and the 
 
 The communication has to be clear and show the main idea to the crowd.
 
---
-
-(img)
-
---
+![alt_text](http://prntscr.com/odlzod)
 
 These following things can be displayed in certain situations:
 
