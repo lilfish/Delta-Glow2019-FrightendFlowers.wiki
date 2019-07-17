@@ -53,5 +53,4 @@ In the section ``programming`` you can find all the documentation about the code
 * [How the WS2812Strip class works]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
 * [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
 * [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
-* [How the motor control works]([RESEARCH]-Motor-dutch-version)
 * [Examples for controlling the stepper]([PROGRAMMING] Controlling the stepper motor)
