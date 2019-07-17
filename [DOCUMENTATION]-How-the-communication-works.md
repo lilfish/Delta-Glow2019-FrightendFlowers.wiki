@@ -30,3 +30,9 @@ Here you see the protocol in action. This is part of the Motor controller code. 
 
 #### Receiving
 On the receiving end, the following solution has to be implemented. For everything to work properly, there has to be a single function, which reads the serial buffer and parses the incoming messages. I have no working example for this, but it should be very straightforward.
+
+### External communication
+There has to be communication between frames as well. Neighboring frames communicate the flow of light pulses to eachother, so a pulse can float from frame to frame. The following is being communicated:
+- What direction does a pulse flow
+- What is the intensity of said pulse
+The direction is also important, but that is determined by the serial port used (i.e. port 1 for left, port 2 for right)
