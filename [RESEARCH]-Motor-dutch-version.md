@@ -1,3 +1,7 @@
+English summary: The best suited motor has been researched and chosen for the Glow project. We chose the stepper motor type, for it's detailed controllability, solid state properties, and potential power.
+
+Examples for implementing can be found in the programming section of the wiki.
+
 **Inleiding**
 
 Voor het project bewegende bloempotten voor Glow hebben we een systeem nodig dat bloempotten van gewicht x in de lucht kan takelen, en ze vervolgens tot een bepaalde hoogte kan laten vallen. Na het vallen wordt de pot weer omhoog getakeld.
