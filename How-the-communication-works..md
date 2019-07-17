@@ -11,7 +11,7 @@ This controller controls the ledstrip, and gets data from the sensor. From the s
 **MotorController** \
 This controller is connected to the motor, the sensor and other frames. To allow for pulses to travel to neighboring frames, the pulses have to be transmitted over serial. The neighboring frames have to know a pulse is coming. Also, any pulses have to be transmitted to the strip, and pulses have to be sent to different frames. 
 
-**This is the hardware design we choose:**
+**This is the hardware design we chose:**
 
 ![Hardware design](https://i.imgur.com/KhYz5gy.png "Hardware design")
 
