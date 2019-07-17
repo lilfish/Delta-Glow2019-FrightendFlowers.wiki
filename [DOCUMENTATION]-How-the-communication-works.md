@@ -1,3 +1,5 @@
+## Author: Geert Boer
+
 What communication goes on between frames, and within frames. I will go over this very quickly.
 
 ### Internal communication
