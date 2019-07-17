@@ -1,4 +1,4 @@
-English summary: The best suited motor has been researched and chosen for the Glow project. We chose the stepper motor type, for it's detailed controllability, solid state properties, and potential power.
+**English summary:** The best suited motor has been researched and chosen for the Glow project. We chose the stepper motor type, for it's detailed controllability, solid state properties, and potential power.
 
 Examples for implementing can be found in the programming section of the wiki.
 
