@@ -26,7 +26,7 @@ In the section ``documentation`` you can find all the documentation documents
 
 * [Frame documentation]([DOCUMENTATION] Frame)
 * [Class diagram]([DOCUMENTATION] Class diagram)
-* [Communication]([PROGRAMMING]How-the-communication-works)
+* [Communication]([DOCUMENTATION] How the communication works)
 
 # Research 
 
