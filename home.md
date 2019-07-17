@@ -35,7 +35,7 @@ In the section ``research`` you can find all the research documents
 * [Plant pot research]([RESEARCH] Plant pot)
 * [Led strips & Animations research]([RESEARCH] Led strip & Animations)
 * [Sensor research]([RESEARCH] Sensors)
-* [Motor research, Dutch with English summary] ([RESEARCH] Motor research (Dutch with English summary))
+* [Motor research, Dutch with English summary]([RESEARCH] Motor research (Dutch with English summary))
 
 # Concepting
 
