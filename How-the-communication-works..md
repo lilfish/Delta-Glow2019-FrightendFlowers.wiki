@@ -25,3 +25,6 @@ void MotorSerialCommunicator::SendPulseLeftFrame(int outgoingIntensity)
 }
 ```
 Here you see the protocol in action. This is part of the Motor controller code. The different frames are separated by the serial port, the content determines the meaning of the message.
+
+#### Receiving
+On the receiving end, the following solution has to be implemented. For everything to work properly, there has to be a single function, which reads the serial buffer and parses the incoming messages. I have no working example for this, but it should be very straightforward.
