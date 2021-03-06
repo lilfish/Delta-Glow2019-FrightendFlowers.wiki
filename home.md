@@ -24,31 +24,31 @@ There is also a ``Todo`` list which can be found [here](Todo)
 
 In the section ``documentation`` you can find all the documentation documents
 
-* [Frame documentation]([DOCUMENTATION] Frame)
-* [Class diagram]([DOCUMENTATION] Class diagram)
+* [Frame documentation]([DOCUMENTATION]-Frame)
+* [Class diagram]([DOCUMENTATION]-Class-diagram)
 
 # Research 
 
 In the section ``research`` you can find all the research documents
 
-* [Plant pot research]([RESEARCH] Plant pot)
-* [Motor research - dutch]([RESEARCH] Motor - dutch version)
-* [Led strips & Animations research]([RESEARCH] Led strip & Animations)
-* [Sensor research]([RESEARCH] Sensors)
+* [Plant pot research]([RESEARCH]-Plant-pot)
+* [Motor research - dutch]([RESEARCH]-Motor---dutch---version)
+* [Led strips & Animations research]([RESEARCH]-Led-strip-&-Animations)
+* [Sensor research]([RESEARCH]-Sensors)
 
 # Concepting
 
 In the section ``concepting`` you can find all the concepting documents
 
-* [Animations concepting]([CONCEPTING] Animations concepting)
+* [Animations concepting]([CONCEPTING]-Animations-concepting)
 
 # Programming
 
 In the section ``programming`` you can find all the documentation about the code
 
 * [How the sensor calculates the state]([PROGRAMMING]-How-the-sensor-calculates-the-state)
-* [Debugging]([PROGRAMMING] Debugging)
-* [How to work with the classes]([PROGRAMMING] How to work with the classes)
+* [Debugging]([PROGRAMMING]-Debugging)
+* [How to work with the classes]([PROGRAMMING]-How-to-work-with-the-classes)
 * [How the WS2812Strip class works]([PROGRAMMING]-How-The-WS2812Strip-Class-Works)
 * [How the pot animations work]([PROGRAMMING]-How-Pot-Animations-Work)
 * [How the pulse animations work]([PROGRAMMING]-How-Pulses-Work)
